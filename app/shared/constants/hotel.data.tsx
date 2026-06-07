@@ -526,6 +526,221 @@ export const hotelData: HotelData = {
       },
     },
   },
+  pbh: {
+    color: "#D1AB4E",
+    textColor: "#4A3525",
+    mapSrc:
+      "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4096.792545251335!2d98.97381780779399!3d18.79303410000001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x30da3a855f81dc0b%3A0xf626974ce323e72f!2sThe%20Peaberry%20Boutique%20Hotel!5e1!3m2!1sth!2sth!4v1780821841482!5m2!1sth!2sth",
+    en: {
+      hero: {
+        hotelName: "The Peaberry Boutique Hotel",
+        hotelType: "Hotel",
+        province: "Chiangmai",
+        hero: "Where Premium Comfort Meets Smart Value",
+        desc: "Modern boutique hotel designed for travelers who value comfort, atmosphere, and unforgettable experiences.",
+        booking: "Book Now",
+        exploreRoom: "Explore Room",
+        coverBg: "/pbh/pbh-cover.jpg",
+      },
+      navbar: {
+        hotelIcon: "Peaberry Boutique Hotel",
+        room: "Rooms",
+        about: "About",
+        facilities: "Facilities",
+        contact: "Contact",
+        picture: "Picture",
+      },
+      about: {
+        label: "About Hotel",
+        title: "Experience the Best of Chiang Mai, Elegantly Restored",
+        desc: "Located near the city center, our hotel combines minimalist modern design with warm hospitality to create a relaxing and memorable experience for every guest.",
+        roomAmount: "x",
+        roomLabel: "Rooms",
+        star: "4.7",
+        guestRate: "196",
+        guestLabel: "Guest Rating",
+        image: "/dmn/de-manor-suit.png",
+      },
+      rooms: {
+        title: "our rooms",
+        label: "Choose Your Perfect Stay",
+        reserve: "Reserve",
+        room: [
+          {
+            roomName: "Double Bed Superior Room",
+            image: "/pbh/dbs-room.jpg",
+            price: "฿x,xxx / Night",
+            roomDesc:
+              "A cozy and modern space featuring a plush double bed and a private bathtub, perfect for solo travelers or couples seeking a smart, relaxing soak.",
+            reserveBtn: "Reserve Room",
+          },
+          {
+            roomName: "Superior King Size Room",
+            image: "/pbh/sks-room.jpg",
+            price: "฿x,xxx / Night",
+            roomDesc:
+              "An upscale, spacious retreat boasting an ultra-comfortable king-size bed and a private bathtub, designed for those who appreciate extra room to unwind in style.",
+            reserveBtn: "Reserve Room",
+          },
+          {
+            roomName: "Deluxe Family Room",
+            image: "/pbh/df-room.jpg",
+            price: "฿x,xxx / Night",
+            roomDesc:
+              "A generously sized, family-friendly suite featuring multiple bedding options and an ensuite bathroom, thoughtfully designed to provide comfort and bonding space for the whole group.",
+            reserveBtn: "Reserve Room",
+          },
+        ],
+      },
+      facilities: [
+        { title: "Water heater", icon: <TbTemperatureCelsius /> },
+        {
+          title: "Cable TV",
+          icon: <IoTvOutline />,
+        },
+        {
+          title: "Air-conditioner",
+          icon: <TbAirConditioning />,
+        },
+        {
+          title: "Refrigerator",
+          icon: <CgSmartHomeRefrigerator />,
+        },
+        {
+          title: "Hair Dryer",
+          icon: <PiHairDryer />,
+        },
+        {
+          title: "Wifi @ Room",
+          icon: <IoWifi />,
+        },
+      ],
+      cta: {
+        label: "Booking Now",
+        title: "Book Your Dream Stay Today",
+        desc: "Enjoy exclusive luxury experiences tailored for your perfect getaway.",
+        reserveBtn: "Reserve Now",
+      },
+      footer: {
+        hotelName: "The Peaberry Boutique Hotel",
+        desc: "Luxury Boutique on budget hotel in Chiangmai",
+        booking: "Booking",
+        instragram: "Instragram",
+        facebook: "Facebook",
+      },
+      contact: {
+        email: "peaberrycm@gmail.com",
+        phone: "093 297 4437",
+        location:
+          "11/1 ถ.อารักษ์ ตำบลศรีภูมิ อำเภอเมืองเชียงใหม่ เชียงใหม่ 50200",
+      },
+    },
+    th: {
+      hero: {
+        hotelName: "เดอะ พีเบอร์รี่ บูทีค โฮเทล",
+        hotelType: "โรงแรม",
+        province: "เชียงใหม่",
+        hero: "ความสะดวกสบายระดับพรีเมียม ในราคาที่คุ้มค่า",
+        desc: "โรงแรมบูทีคสไตล์โมเดิร์นที่ออกแบบมาเพื่อนักเดินทางที่ให้ความสำคัญกับความสะดวกสบาย บรรยากาศที่ดี และประสบการณ์ที่น่าประทับใจ",
+        booking: "จองเลย",
+        exploreRoom: "ดูห้องพัก",
+        coverBg: "/pbh/pbh-cover.jpg",
+      },
+      navbar: {
+        hotelIcon: "เดอะ พีเบอร์รี่ บูทีค โฮเทล",
+        room: "ห้องพัก",
+        about: "เกี่ยวกับเรา",
+        facilities: "สิ่งอำนวยความสะดวก",
+        contact: "ติดต่อเรา",
+        picture: "รูปภาพ",
+      },
+      about: {
+        label: "เกี่ยวกับโรงแรม",
+        title:
+          "สัมผัสสิ่งที่ดีที่สุดของเชียงใหม่ ในบรรยากาศที่รีโนเวทอย่างมีระดับ",
+        desc: "ตั้งอยู่ใกล้ใจกลางเมือง โรงแรมของเราผสมผสานการออกแบบสไตล์โมเดิร์นมินิมอลเข้ากับการต้อนรับที่อบอุ่น เพื่อสร้างประสบการณ์ที่ผ่อนคลายและน่าจดจำให้กับแขกทุกท่าน",
+        roomAmount: "x",
+        roomLabel: "ห้องพัก",
+        star: "4.7",
+        guestRate: "196",
+        guestLabel: "รีวิวจากผู้เข้าพัก",
+        image: "/dmn/de-manor-suit.png",
+      },
+      rooms: {
+        title: "ห้องพักของเรา",
+        label: "เลือกห้องพักที่สมบูรณ์แบบสำหรับคุณ",
+        reserve: "สำรองห้องพัก",
+        room: [
+          {
+            roomName: "Double Bed Superior Room",
+            image: "/pbh/dbs-room.jpg",
+            price: "฿x,xxx / คืน",
+            roomDesc:
+              "พื้นที่พักผ่อนที่อบอุ่นและทันสมัย มาพร้อมเตียงคู่หนานุ่มและอ่างอาบน้ำส่วนตัว เหมาะสำหรับผู้เข้าพักคนเดียวหรือคู่รักที่ต้องการแช่น้ำผ่อนคลายสบายๆ",
+            reserveBtn: "จองห้องพัก",
+          },
+          {
+            roomName: "Superior King Size Room",
+            image: "/pbh/sks-room.jpg",
+            price: "฿x,xxx / คืน",
+            roomDesc:
+              "ยกระดับการพักผ่อนด้วยห้องพักที่กว้างขวางขึ้น โดดเด่นด้วยเตียงคิงไซส์หนานุ่มเป็นพิเศษและอ่างอาบน้ำส่วนตัว ออกแบบมาสำหรับผู้ที่ชอบพื้นที่กว้างขวางเพื่อการพักผ่อนอย่างมีสไตล์",
+            reserveBtn: "จองห้องพัก",
+          },
+          {
+            roomName: "Deluxe Family Room",
+            image: "/pbh/df-room.jpg",
+            price: "฿x,xxx / คืน",
+            roomDesc:
+              "ห้องพักขนาดใหญ่สำหรับครอบครัว รองรับการเข้าพักด้วยเตียงหลากหลายรูปแบบพร้อมห้องน้ำในตัว ออกแบบอย่างใส่ใจเพื่อให้ความสะดวกสบายและพื้นที่แห่งความสุขสำหรับทุกคนในกลุ่ม",
+            reserveBtn: "จองห้องพัก",
+          },
+        ],
+      },
+      facilities: [
+        { title: "เครื่องทำน้ำอุ่น", icon: <TbTemperatureCelsius /> },
+        {
+          title: "เคเบิลทีวี",
+          icon: <IoTvOutline />,
+        },
+        {
+          title: "เครื่องปรับอากาศ",
+          icon: <TbAirConditioning />,
+        },
+        {
+          title: "ตู้เย็น",
+          icon: <CgSmartHomeRefrigerator />,
+        },
+        {
+          title: "ไดร์เป่าผม",
+          icon: <PiHairDryer />,
+        },
+        {
+          title: "ฟรี Wi-Fi ในห้องพัก",
+          icon: <IoWifi />,
+        },
+      ],
+      cta: {
+        label: "จองห้องพักตอนนี้",
+        title: "จองห้องพักในฝันของคุณวันนี้",
+        desc: "เพลิดเพลินไปกับการพักผ่อนสุดพิเศษที่ออกแบบมาเพื่อการพักผ่อนที่สมบูรณ์แบบของคุณ",
+        reserveBtn: "จองเลย",
+      },
+      footer: {
+        hotelName: "เดอะ พีเบอร์รี่ บูทีค โฮเทล",
+        desc: "โรงแรมบูทีคสุดหรูในราคาประหยัด ใจกลางเชียงใหม่",
+        booking: "การจองห้องพัก",
+        instragram: "Instagram",
+        facebook: "Facebook",
+      },
+      contact: {
+        email: "peaberrycm@gmail.com",
+        phone: "093 297 4437",
+        location:
+          "11/1 ถ.อารักษ์ ตำบลศรีภูมิ อำเภอเมืองเชียงใหม่ เชียงใหม่ 50200",
+      },
+    },
+  },
 };
 
 export interface IHotelData {
