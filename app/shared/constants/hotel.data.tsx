@@ -741,6 +741,227 @@ export const hotelData: HotelData = {
       },
     },
   },
+  nps: {
+    color: "#D1AB4E",
+    textColor: "#4A3525",
+    mapSrc:
+      "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2048.418730977482!2d98.98048258189125!3d18.791188000000005!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x30da3b3744c173e7%3A0x31c234ef4ef66644!2sNANEE%20Phra%20Singh!5e1!3m2!1sth!2sth!4v1780844679222!5m2!1sth!2sth",
+    en: {
+      hero: {
+        hotelName: "NANEE Phra Singh Hotel",
+        hotelType: "Hotel",
+        province: "Chiangmai",
+        hero: "Where Premium Comfort Meets Smart Value",
+        desc: "Modern boutique hotel designed for travelers who value comfort, atmosphere, and unforgettable experiences.",
+        booking: "Book Now",
+        exploreRoom: "Explore Room",
+        coverBg: "/nps/nps-cover.jpg",
+      },
+      navbar: {
+        hotelIcon: "NANEE Phra Singh Hotel",
+        room: "Rooms",
+        about: "About",
+        facilities: "Facilities",
+        contact: "Contact",
+        picture: "Picture",
+      },
+      about: {
+        label: "About Hotel",
+        title: "Experience the Best of Chiang Mai, Elegantly Restored",
+        desc: "Located near the city center, our hotel combines minimalist modern design with warm hospitality to create a relaxing and memorable experience for every guest.",
+        roomAmount: "x",
+        roomLabel: "Rooms",
+        star: "4.7",
+        guestRate: "196",
+        guestLabel: "Guest Rating",
+        image: "/dmn/de-manor-suit.png",
+      },
+      rooms: {
+        title: "our rooms",
+        label: "Choose Your Perfect Stay",
+        reserve: "Reserve",
+        room: [
+          {
+            roomName: "Superior King Size Room",
+            image: "/nps/spk-room.jpg",
+            price: "฿x,xxx / Night",
+            roomDesc:
+              "A cozy and modern space featuring a plush king-size bed and a private bathtub, perfect for solo travelers or couples seeking a smart, relaxing soak in style.",
+            reserveBtn: "Reserve Room",
+          },
+          {
+            roomName: "Deluxe King Size Room",
+            image: "/nps/ks-room.jpg",
+            price: "฿x,xxx / Night",
+            roomDesc:
+              "An upscale, spacious retreat boasting an ultra-comfortable king-size bed and a premium private bathtub, designed for those who appreciate extra room to unwind in luxury.",
+            reserveBtn: "Reserve Room",
+          },
+          {
+            roomName: "Superior Double Bed Room",
+            image: "/nps/sdb-room.jpg",
+            price: "฿x,xxx / Night",
+            roomDesc:
+              "A generously sized, family-friendly suite featuring two comfortable double beds and an ensuite bathroom, thoughtfully designed to provide space and comfort for the whole group.",
+            reserveBtn: "Reserve Room",
+          },
+        ],
+      },
+      facilities: [
+        { title: "Water heater", icon: <TbTemperatureCelsius /> },
+        {
+          title: "Cable TV",
+          icon: <IoTvOutline />,
+        },
+        {
+          title: "Air-conditioner",
+          icon: <TbAirConditioning />,
+        },
+        {
+          title: "Refrigerator",
+          icon: <CgSmartHomeRefrigerator />,
+        },
+        {
+          title: "Hair Dryer",
+          icon: <PiHairDryer />,
+        },
+        {
+          title: "Wifi @ Room",
+          icon: <IoWifi />,
+        },
+        {
+          title: "Swimming Pool",
+          icon: <FaSwimmer />,
+        },
+      ],
+      cta: {
+        label: "Booking Now",
+        title: "Book Your Dream Stay Today",
+        desc: "Enjoy exclusive luxury experiences tailored for your perfect getaway.",
+        reserveBtn: "Reserve Now",
+      },
+      footer: {
+        hotelName: "NANEE Phra Singh Hotel",
+        desc: "Luxury on budget hotel in Chiangmai",
+        booking: "Booking",
+        instragram: "Instragram",
+        facebook: "Facebook",
+      },
+      contact: {
+        email: "info@naneechiangmai.com",
+        phone: "082 167 6339",
+        location: `2/2 Singharat 1 Alley, - Si Phum Mueang Chiang Mai Chiang Mai TH 50200 NANEE Old CIty House`,
+      },
+    },
+    th: {
+      hero: {
+        hotelName: "NANEE Phra Singh Hotel",
+        hotelType: "โรงแรม",
+        province: "เชียงใหม่",
+        hero: "ความสบายระดับพรีเมียม ในราคาที่คุ้มค่า",
+        desc: "โรงแรมบูติกสไตล์โมเดิร์น ออกแบบมาเพื่อนักเดินทางที่ให้ความสำคัญกับความสะดวกสบาย บรรยากาศที่ดี และประสบการณ์ที่น่าจดจำ",
+        booking: "จองเลย",
+        exploreRoom: "ดูห้องพัก",
+        coverBg: "/nps/nps-cover.jpg",
+      },
+      navbar: {
+        hotelIcon: "NANEE Phra Singh Hotel",
+        room: "ห้องพัก",
+        about: "เกี่ยวกับเรา",
+        facilities: "สิ่งอำนวยความสะดวก",
+        contact: "ติดต่อเรา",
+        picture: "รูปภาพ",
+      },
+      about: {
+        label: "เกี่ยวกับโรงแรม",
+        title:
+          "สัมผัสสิ่งที่ดีที่สุดของเชียงใหม่ ในบรรยากาศที่ได้รับการรีโนเวทอย่างมีระดับ",
+        desc: "ตั้งอยู่ใกล้ใจกลางเมือง โรงแรมของเราผสมผสานดีไซน์โมเดิร์นมินิมอลเข้ากับการต้อนรับที่อบอุ่น เพื่อมอบประสบการณ์ที่ผ่อนคลายและน่าจดจำให้กับแขกทุกท่าน",
+        roomAmount: "x",
+        roomLabel: "ห้องพัก",
+        star: "4.7",
+        guestRate: "196",
+        guestLabel: "คะแนนจากผู้เข้าพัก",
+        image: "/dmn/de-manor-suit.png",
+      },
+      rooms: {
+        title: "ห้องพักของเรา",
+        label: "เลือกห้องพักที่เหมาะกับคุณ",
+        reserve: "จองห้องพัก",
+        room: [
+          {
+            roomName: "Superior King Size Room",
+            image: "/nps/spk-room.jpg",
+            price: "฿x,xxx / คืน",
+            roomDesc:
+              "พื้นที่พักผ่อนที่อบอุ่นและทันสมัย พร้อมเตียงคิงไซส์หนานุ่มและอ่างอาบน้ำส่วนตัว เหมาะสำหรับผู้เข้าพักคนเดียวหรือคู่รักที่มองหาความผ่อนคลายอย่างมีสไตล์",
+            reserveBtn: "จองห้องนี้",
+          },
+          {
+            roomName: "Deluxe King Size Room",
+            image: "/nps/ks-room.jpg",
+            price: "฿x,xxx / คืน",
+            roomDesc:
+              "ห้องพักระดับอัปสเกลที่กว้างขวาง โดดเด่นด้วยเตียงคิงไซส์ที่นอนสบายเป็นพิเศษและอ่างอาบน้ำส่วนตัวสุดพรีเมียม ออกแบบมาสำหรับผู้ที่ชอบพื้นที่กว้างขวางเพื่อการผ่อนคลายอย่างหรูหรา",
+            reserveBtn: "จองห้องนี้",
+          },
+          {
+            roomName: "Superior Double Bed Room",
+            image: "/nps/sdb-room.jpg",
+            price: "฿x,xxx / คืน",
+            roomDesc:
+              "ห้องพักขนาดใหญ่ เหมาะสำหรับครอบครัว มาพร้อมเตียงคู่ (Double Bed) สองเตียงนอนสบายและห้องน้ำในตัว ออกแบบมาอย่างใส่ใจเพื่อให้พื้นที่และความสะดวกสบายสำหรับกลุ่มของคุณ",
+            reserveBtn: "จองห้องนี้",
+          },
+        ],
+      },
+      facilities: [
+        { title: "เครื่องทำน้ำอุ่น", icon: <TbTemperatureCelsius /> },
+        {
+          title: "เคเบิลทีวี",
+          icon: <IoTvOutline />,
+        },
+        {
+          title: "เครื่องปรับอากาศ",
+          icon: <TbAirConditioning />,
+        },
+        {
+          title: "ตู้เย็น",
+          icon: <CgSmartHomeRefrigerator />,
+        },
+        {
+          title: "ไดร์เป่าผม",
+          icon: <PiHairDryer />,
+        },
+        {
+          title: "บริการ Wi-Fi ในห้องพัก",
+          icon: <IoWifi />,
+        },
+        {
+          title: "สระว่ายน้ำ",
+          icon: <FaSwimmer />,
+        },
+      ],
+      cta: {
+        label: "จองห้องพักเลย",
+        title: "จองห้องพักในฝันของคุณวันนี้",
+        desc: "เพลิดเพลินกับประสบการณ์สุดพิเศษที่ออกแบบมาเพื่อการพักผ่อนที่สมบูรณ์แบบของคุณ",
+        reserveBtn: "จองเลย",
+      },
+      footer: {
+        hotelName: "NANEE Phra Singh Hotel",
+        desc: "โรงแรมหรูในราคาประหยัด ใจกลางเชียงใหม่",
+        booking: "การจองห้องพัก",
+        instragram: "Instagram", // Fixed typo from 'Instragram' to standard 'Instagram'
+        facebook: "Facebook",
+      },
+      contact: {
+        email: "info@naneechiangmai.com",
+        phone: "082 167 6339",
+        location: `2/2 ซอย สิงหราช 1 - ตำบล ศรีภูมิ อำเภอ เมืองเชียงใหม่ เชียงใหม่ 50200 นานี โอลด์ ซิตี้ เฮ้าส์`,
+      },
+    },
+  },
 };
 
 export interface IHotelData {
