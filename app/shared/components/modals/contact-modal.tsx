@@ -67,7 +67,6 @@ export default function ContactModal({
               <div className="relative rounded-[2rem] bg-white p-8 shadow-2xl">
                 {/* Close */}
                 <button
-                  style={{ color: textColor }}
                   onClick={onClose}
                   className="absolute right-5 top-8 rounded-full p-2 transition hover:bg-gray-100"
                 >
@@ -76,12 +75,7 @@ export default function ContactModal({
 
                 {/* Header */}
                 <div className="mb-8">
-                  <h2
-                    style={{ color: textColor }}
-                    className="text-3xl font-bold"
-                  >
-                    Contact Us
-                  </h2>
+                  <h2 className="text-3xl font-bold">Contact Us</h2>
 
                   <p className="mt-2 text-gray-500">
                     Feel free to reach out anytime.
@@ -91,14 +85,11 @@ export default function ContactModal({
                 {/* Contact Items */}
                 <div className="space-y-5">
                   <div className="flex items-center gap-4">
-                    <div
-                      style={{ color: textColor }}
-                      className="rounded-2xl bg-gray-100 p-3"
-                    >
+                    <div className="rounded-2xl bg-gray-100 p-3">
                       <FiMail size={20} />
                     </div>
 
-                    <div style={{ color: textColor }}>
+                    <div>
                       <p className="text-sm text-gray-500">Email</p>
 
                       <p className="font-medium">{byLangData?.email}</p>
@@ -106,14 +97,11 @@ export default function ContactModal({
                   </div>
 
                   <div className="flex items-center gap-4">
-                    <div
-                      style={{ color: textColor }}
-                      className="rounded-2xl bg-gray-100 p-3"
-                    >
+                    <div className="rounded-2xl bg-gray-100 p-3">
                       <FiPhone size={20} />
                     </div>
 
-                    <div style={{ color: textColor }}>
+                    <div>
                       <p className="text-sm text-gray-500">Phone</p>
 
                       <p className="font-medium">{byLangData?.phone}</p>
@@ -121,14 +109,11 @@ export default function ContactModal({
                   </div>
 
                   <div className="flex items-center gap-4">
-                    <div
-                      style={{ color: textColor }}
-                      className="rounded-2xl bg-gray-100 p-3"
-                    >
+                    <div className="rounded-2xl bg-gray-100 p-3">
                       <FiMapPin size={20} />
                     </div>
 
-                    <div style={{ color: textColor }}>
+                    <div>
                       <p className="text-sm text-gray-500">Location</p>
 
                       <p className="font-medium">{byLangData?.location}</p>

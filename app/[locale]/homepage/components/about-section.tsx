@@ -40,6 +40,7 @@ export default function AboutSection() {
     th?: IHotelData;
     color: string;
     textColor: string;
+    mapSrc: string;
   };
   if (!currentData) {
     notFound();
@@ -47,6 +48,7 @@ export default function AboutSection() {
   const byLangData = currentData[locale as "th" | "en"]?.about;
   const mainTheme = currentData.color;
   const textColor = currentData.textColor;
+  const mapSrc = currentData.mapSrc;
   return (
     <>
       <section
@@ -138,7 +140,7 @@ export default function AboutSection() {
           viewport={{ once: true, amount: 0.3 }}
         >
           <motion.iframe
-            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4096.941563924954!2d99.01955377519819!3d18.78690868235906!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x30da25afcfa07213%3A0xfd1b42df7c724ada!2sDe%20Manor%20Chiangmai%20Hotel!5e1!3m2!1sth!2sth!4v1780050619656!5m2!1sth!2sth"
+            src={mapSrc}
             className="h-[450px] w-full rounded-[2rem] shadow-2xl"
             style={{ border: 0 }}
             allowFullScreen

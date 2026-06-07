@@ -6,13 +6,21 @@ import { TbAirConditioning, TbTemperatureCelsius } from "react-icons/tb";
 
 export type HotelData = Record<
   string,
-  { en: IHotelData; th?: IHotelData; color: string; textColor: string }
+  {
+    en: IHotelData;
+    th?: IHotelData;
+    color: string;
+    textColor: string;
+    mapSrc: string;
+  }
 >;
 
 export const hotelData: HotelData = {
   dmn: {
     color: "#D1AB4E",
     textColor: "#4A3525",
+    mapSrc:
+      "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4096.941563924954!2d99.01955377519819!3d18.78690868235906!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x30da25afcfa07213%3A0xfd1b42df7c724ada!2sDe%20Manor%20Chiangmai%20Hotel!5e1!3m2!1sth!2sth!4v1780050619656!5m2!1sth!2sth",
     en: {
       hero: {
         hotelName: "De Manor Chiangmai Hotel",
@@ -260,6 +268,261 @@ export const hotelData: HotelData = {
         phone: "098 496 4266",
         location:
           "43 ตำบลหนองป่าครั่ง อำเภอเมืองเชียงใหม่ หนองป่าครั่ง เมือง เชียงใหม่ 50000, Chiang Mai, Thailand, Chiang Mai, Chiang Mai, Thailand, 50000",
+      },
+    },
+  },
+  dsp: {
+    color: "#D1AB4E",
+    textColor: "#4A3525",
+    mapSrc:
+      "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1243.569882182795!2d98.9909778362167!3d18.793881180623117!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x30da3bff86d41fc9%3A0x81e9e9f3325b1d5f!2sDe%20Sripoom%20Hotel!5e1!3m2!1sth!2sth!4v1780414771471!5m2!1sth!2sth",
+    en: {
+      hero: {
+        hotelName: "De Sripoom Hotel",
+        hotelType: "Hotel",
+        province: "Chiangmai",
+        hero: "Where Premium Comfort Meets Smart Value",
+        desc: "Modern boutique hotel designed for travelers who value comfort, atmosphere, and unforgettable experiences.",
+        booking: "Book Now",
+        exploreRoom: "Explore Room",
+        coverBg: "/dsp/dsp-cover.jpg",
+      },
+      navbar: {
+        hotelIcon: "De Sripoom Hotel",
+        room: "Rooms",
+        about: "About",
+        facilities: "Facilities",
+        contact: "Contact",
+        picture: "Picture",
+      },
+      about: {
+        label: "About Hotel",
+        title: "Experience the Best of Chiang Mai, Elegantly Restored",
+        desc: "Located near the city center, our hotel combines minimalist modern design with warm hospitality to create a relaxing and memorable experience for every guest.",
+        roomAmount: "x",
+        roomLabel: "Rooms",
+        star: "4.4",
+        guestRate: "212",
+        guestLabel: "Guest Rating",
+        image: "/dmn/de-manor-suit.png",
+      },
+      rooms: {
+        title: "our rooms",
+        label: "Choose Your Perfect Stay",
+        reserve: "Reserve",
+        room: [
+          {
+            roomName: "Deluxe Double Room with Bath",
+            image: "/dsp/dd-room.jpg",
+            price: "฿x,xxx / Night",
+            roomDesc:
+              "A cozy and modern space featuring a plush double bed and a private bathtub, perfect for solo travelers or couples seeking a smart, relaxing soak.",
+            reserveBtn: "Reserve Room",
+          },
+          {
+            roomName: "Double Room with Balcony",
+            image: "/dsp/db-room.jpg",
+            price: "฿x,xxx / Night",
+            roomDesc:
+              "Bright and smartly designed with a comfortable double bed and a private balcony to enjoy fresh air and scenic views. Ideal for couples or solo explorers.",
+            reserveBtn: "Reserve Room",
+          },
+          {
+            roomName: "Studio with Spa Bath",
+            image: "/dsp/ssb-room.jpg",
+            price: "฿x,xxx / Night",
+            roomDesc:
+              "Elevate your stay with extra space, premium amenities, and a luxurious in-room spa bath designed for ultimate pampering and relaxation.",
+            reserveBtn: "Reserve Room",
+          },
+          {
+            roomName: "Double Room with Mountain View",
+            image: "/dsp/mv-room.jpg",
+            price: "฿x,xxx / Night",
+            roomDesc:
+              "Experience sophisticated comfort with an oversized double bed and stunning, unobstructed mountain views right from your window.",
+            reserveBtn: "Reserve Room",
+          },
+          {
+            roomName: "De Manor Suite",
+            image: "/dsp/ssb-room.jpg",
+            price: "฿x,xxx / Night",
+            roomDesc:
+              "Our signature and most spacious suite, featuring a separate living area, top-tier luxury details, and an unmatched sense of privacy.",
+            reserveBtn: "Reserve Room",
+          },
+        ],
+      },
+      facilities: [
+        { title: "Water heater", icon: <TbTemperatureCelsius /> },
+        {
+          title: "Cable TV",
+          icon: <IoTvOutline />,
+        },
+        {
+          title: "Air-conditioner",
+          icon: <TbAirConditioning />,
+        },
+        {
+          title: "Refrigerator",
+          icon: <CgSmartHomeRefrigerator />,
+        },
+        {
+          title: "Hair Dryer",
+          icon: <PiHairDryer />,
+        },
+        {
+          title: "Wifi @ Room",
+          icon: <IoWifi />,
+        },
+        {
+          title: "Swimming Pool",
+          icon: <FaSwimmer />,
+        },
+      ],
+      cta: {
+        label: "Booking Now",
+        title: "Book Your Dream Stay Today",
+        desc: "Enjoy exclusive luxury experiences tailored for your perfect getaway.",
+        reserveBtn: "Reserve Now",
+      },
+      footer: {
+        hotelName: "De Sripoom Hotel",
+        desc: "Luxury on budget hotel in Chiangmai",
+        booking: "Booking",
+        instragram: "Instragram",
+        facebook: "Facebook",
+      },
+      contact: {
+        email: "bughaisear@gmail.com",
+        phone: "062 037 4422",
+        location:
+          "De Sripoom Hotel 22 Sripoomroad Lane 1, Chiang Mai, Thailand, 50200",
+      },
+    },
+    th: {
+      hero: {
+        hotelName: "โรงแรม เดอ ศรีภูมิ",
+        hotelType: "โรงแรม",
+        province: "เชียงใหม่",
+        hero: "นิยามใหม่ของความสะดวกสบายระดับพรีเมียม ในราคาที่คุ้มค่า",
+        desc: "โรงแรมบูติกสไตล์โมเดิร์นที่ออกแบบมาเพื่อนักเดินทางที่ให้ความสำคัญกับความสะดวกสบาย บรรยากาศที่ดี และประสบการณ์ที่น่าประทับใจ",
+        booking: "จองเลย",
+        exploreRoom: "ดูห้องพัก",
+        coverBg: "/dsp/dsp-cover.jpg",
+      },
+      navbar: {
+        hotelIcon: "De Sripoom Hotel",
+        room: "ห้องพัก",
+        about: "เกี่ยวกับเรา",
+        facilities: "สิ่งอำนวยความสะดวก",
+        contact: "ติดต่อเรา",
+        picture: "รูปภาพ",
+      },
+      about: {
+        label: "เกี่ยวกับโรงแรม",
+        title:
+          "สัมผัสประสบการณ์ที่ดีที่สุดในเชียงใหม่ รายล้อมด้วยการตกแต่งอย่างมีระดับ",
+        desc: "ตั้งอยู่ใกล้ใจกลางเมือง โรงแรมของเราผสมผสานการออกแบบสไตล์มินิมอลร่วมสมัยเข้ากับการต้อนรับที่อบอุ่น เพื่อมอบประสบการณ์ที่ผ่อนคลายและน่าจดจำให้แก่ผู้เข้าพักทุกท่าน",
+        roomAmount: "x",
+        roomLabel: "ห้องพัก",
+        star: "4.4",
+        guestRate: "212",
+        guestLabel: "รีวิวจากผู้เข้าพัก",
+        image: "/dmn/de-manor-suit.png",
+      },
+      rooms: {
+        title: "ห้องพักของเรา",
+        label: "เลือกห้องพักที่สมบูรณ์แบบสำหรับคุณ",
+        reserve: "จองห้องพัก",
+        room: [
+          {
+            roomName: "Deluxe Double Room with Bath",
+            image: "/dsp/dd-room.jpg",
+            price: "฿x,xxx / คืน",
+            roomDesc:
+              "พื้นที่พักผ่อนที่อบอุ่นและทันสมัย มาพร้อมเตียงเดี่ยวขนาดใหญ่ (Double Bed) และอ่างอาบน้ำส่วนตัว เหมาะอย่างยิ่งสำหรับนักเดินทางคนเดียวหรือคู่รักที่ต้องการแช่น้ำผ่อนคลายอย่างชาญฉลาด",
+            reserveBtn: "จองห้องนี้",
+          },
+          {
+            roomName: "Double Room with Balcony",
+            image: "/dsp/db-room.jpg",
+            price: "฿x,xxx / คืน",
+            roomDesc:
+              "ห้องพักบรรยากาศโปร่งสบายพร้อมการออกแบบที่ลงตัว มีเตียงเดี่ยวขนาดใหญ่และระเบียงส่วนตัวสำหรับรับลมชมวิว เหมาะสำหรับคู่รักหรือผู้ที่ชอบออกไปสำรวจเมือง",
+            reserveBtn: "จองห้องนี้",
+          },
+          {
+            roomName: "Studio with Spa Bath",
+            image: "/dsp/ssb-room.jpg",
+            price: "฿x,xxx / คืน",
+            roomDesc:
+              "ยกระดับการเข้าพักของคุณด้วยพื้นที่ที่กว้างขวางขึ้น สิ่งอำนวยความสะดวกระดับพรีเมียม และอ่างสปาส่วนตัวในห้องพักที่ออกแบบมาเพื่อการดูแลตัวเองและการผ่อนคลายขั้นสูงสุด",
+            reserveBtn: "จองห้องนี้",
+          },
+          {
+            roomName: "Double Room with Mountain View",
+            image: "/dsp/mv-room.jpg",
+            price: "฿x,xxx / คืน",
+            roomDesc:
+              "สัมผัสความสะดวกสบายเหนือระดับด้วยเตียงเดี่ยวขนาดใหญ่พิเศษและวิวภูเขาอันงดงามแบบไม่มีอะไรบดบัง สรวงสวรรค์ส่วนตัวส่งตรงจากหน้าต่างห้องพักของคุณ",
+            reserveBtn: "จองห้องนี้",
+          },
+          {
+            roomName: "De Manor Suite",
+            image: "/dsp/ssb-room.jpg",
+            price: "฿x,xxx / คืน",
+            roomDesc:
+              "ห้องสวีทที่เป็นเอกลักษณ์และกว้างขวางที่สุดของเรา โดดเด่นด้วยพื้นที่นั่งเล่นแยกเป็นสัดส่วน รายละเอียดความหรูหราระดับท็อปคลาส และมอบความเป็นส่วนตัวที่ไม่มีใครเทียบได้",
+            reserveBtn: "จองห้องนี้",
+          },
+        ],
+      },
+      facilities: [
+        { title: "เครื่องทำน้ำอุ่น", icon: <TbTemperatureCelsius /> },
+        {
+          title: "ทีวีเคเบิล",
+          icon: <IoTvOutline />,
+        },
+        {
+          title: "เครื่องปรับอากาศ",
+          icon: <TbAirConditioning />,
+        },
+        {
+          title: "ตู้เย็น",
+          icon: <CgSmartHomeRefrigerator />,
+        },
+        {
+          title: "ไดร์เป่าผม",
+          icon: <PiHairDryer />,
+        },
+        {
+          title: "อินเทอร์เน็ตไร้สาย (Wi-Fi)",
+          icon: <IoWifi />,
+        },
+        {
+          title: "สระว่ายน้ำ",
+          icon: <FaSwimmer />,
+        },
+      ],
+      cta: {
+        label: "จองเลย",
+        title: "จองห้องพักในฝันของคุณวันนี้",
+        desc: "เพลิดเพลินกับประสบการณ์ความหรูหราสุดพิเศษที่ออกแบบมาเพื่อการพักผ่อนที่สมบูรณ์แบบของคุณ",
+        reserveBtn: "จองตอนนี้",
+      },
+      footer: {
+        hotelName: "De Sripoom Hotel",
+        desc: "โรงแรมหรูในราคาประหยัด ใจกลางเชียงใหม่",
+        booking: "การจองห้องพัก",
+        instragram: "Instagram",
+        facebook: "Facebook",
+      },
+      contact: {
+        email: "bughaisear@gmail.com",
+        phone: "062 037 4422",
+        location:
+          "โรงแรมเดอ ศรีภูมิ 22 ถนนศรีภูมิ ซอย 1 ตำบลศรีภูมิ อำเภอเมืองเชียงใหม่ จังหวัดเชียงใหม่ 50200",
       },
     },
   },

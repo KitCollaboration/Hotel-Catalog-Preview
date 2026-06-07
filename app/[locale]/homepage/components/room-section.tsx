@@ -4,6 +4,7 @@ import ReserveButton from "@/app/shared/components/reserve-button";
 import { hotelData, IHotelData } from "@/app/shared/constants/hotel.data";
 import { motion, Variants } from "framer-motion";
 import { notFound, useParams, useRouter } from "next/navigation";
+import { useEffect } from "react";
 
 export default function RoomSection({ fadeUp }: { fadeUp: Variants }) {
   const { locale, hotel } = useParams();
@@ -15,12 +16,14 @@ export default function RoomSection({ fadeUp }: { fadeUp: Variants }) {
     color: string;
     textColor: string;
   };
+  console.log(hotel, ":hotel");
   if (!currentData) {
     notFound();
   }
   const byLangData = currentData[locale as "th" | "en"]?.rooms;
   const mainTheme = currentData.color;
   const textColor = currentData.textColor;
+  useEffect(() => {}, [hotel]);
   return (
     <>
       <motion.section
